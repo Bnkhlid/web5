@@ -1,0 +1,42 @@
+:root{
+  --bg:#0b1220; --card:#0f1724; --muted:#9aa4b2; --accent:#7c3aed;
+  --accent2:#06b6d4; --green:#10b981;
+}
+*{box-sizing:border-box}
+body{
+  background:linear-gradient(180deg,#06080c, #07102a);
+  color:#7c3aed; font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  margin:0; padding:24px;
+}
+.container{max-width:820px; margin:20px auto;}
+header h1{margin:0; color:var(--accent); font-size:28px}
+.lead{color:var(--muted); margin-top:6px}
+.card{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 20px rgba(2,6,23,.6); margin-top:18px}
+input, select{width:100%; padding:10px; border-radius:8px; border:1px solid #172033; background:#071227; color:#7c3aed; margin:8px 0}
+.row{display:flex; gap:10px; align-items:center}
+.row select{flex:1}
+.btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent2)); color:#f9f9fa; border:none; padding:10px 16px; border-radius:10px; cursor:pointer}
+.jobs{margin-top:12px}
+.job{background:#071428; padding:10px; border-radius:8px; margin-bottom:10px}
+.job .meta{display:flex; justify-content:space-between; align-items:center}
+.progress{height:10px; background:#0b2330; border-radius:8px; overflow:hidden; margin-top:8px}
+.progress > i{display:block; height:100%; width:0%; background:linear-gradient(90deg,var(--accent),var(--accent2)); transition:width .3s}
+.small{font-size:12px; color:var(--muted)}
+footer{margin-top:16px; color:var(--muted)}
+a.download-btn{background:linear-gradient(90deg,var(--accent),var(--accent2)); padding:6px 10px; border-radius:8px; color:#ffffff; text-decoration:none}
+.card {
+  position: relative;
+  background: url("photo_2025-10-11_15-54-13.jpg") center/cover no-repeat;
+  border-radius: 120px;
+  padding: 250px;
+  box-shadow: 0 6px 20px rgba(2,6,23,.6);
+  margin-top: 40px;
+  overflow: hidden;
+}
+
+.card > * {
+  position: relative;
+  z-index: 2;
+}
+
+

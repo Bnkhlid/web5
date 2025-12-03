@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MEMO Downloader - Web</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>🎥 MEMO Downloader</h1>
+      <p class="lead">Download videos from YouTube, TikTok, Facebook, Instagram and X.</p>
+    </header>
+
+    <section class="card">
+      <label>Video URL</label>
+      <input id="url" placeholder="https://..." />
+      <div class="row">
+        <select id="quality">
+          <option value="high">⬇ High Quality</option>
+          <option value="medium">⬇ Medium (720p)</option>
+          <option value="low">⬇ Low</option>
+          <option value="audio">🎧 Audio only</option>
+        </select>
+        <button id="start" class="btn-primary">Start Download</button>
+      </div>
+
+      <div id="jobs" class="jobs"></div>
+    </section>
+
+    <footer>
+      <small>Version 2.2 • MEMO 💻</small>
+    </footer>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
